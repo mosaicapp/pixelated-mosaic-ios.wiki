@@ -56,6 +56,7 @@ Continuous Integration ensures that every commit will result in the whole applic
 We use [travis-ci](https://travis-ci.org/SwiftMeetupHamburg) to monitor our Github repo and to build and test the app with every commit. Having a green build on travis is our **highest priority**, no discussion. If your commit breaks the build you go and fix it. Otherwise prepare that it will be reverted to the last commit that was green. 
 
 #### Test environments
+For integration tests and for manual testing it is beneficial to have a shared test environment. Of course you can simply spin up a pixelated user agent on your local machine as described in the [pixelated-user-agent Readme](https://github.com/pixelated/pixelated-user-agent/blob/master/README.md) instead. If you want to avoid that, you can use the shared test environment **that still needs to be setup :cry:**  
 
 ### Using the Storyboard
 We decided to roll with the storyboard to create our views. This has been quite a controversial discussion since the storyboard is known to be a pain in the ass sometimes. However, we prefer to have visual guidance, discoverability and a cleaner codebase and are willing to deal with some of the quirks the storyboard has.

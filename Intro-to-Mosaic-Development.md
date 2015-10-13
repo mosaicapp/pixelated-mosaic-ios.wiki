@@ -40,10 +40,15 @@ We believe that testing is an essential part of developing software. We acknowle
 Swift is so far lacking a real Mocking framework which might make testing a little bit more cumbersome on a unit level. We are still convinced that the slight extra effort of mocking your stuff manually (e.g. by providing stubbed or mocked subclasses in your tests) is absolutely worth it. For other levels of testing there are plenty of frameworks around that can help you with writing clear and simple tests.
 
 #### What kind of tests do we have?
-Unit Tests with XCTest
-Integration Tests with XCTest - using real network calls to pixelated dev system
-Acceptance Tests with Quick - BDD style
-Testing UI Flows with UI Tests
+Following the schematics of the [test pyramid](http://martinfowler.com/bliki/TestPyramid.html) we have different kinds of tests with different granularity. A rule of thumb is to test your code as "low" as possible. If you can write a *Unit Test* that covers your entire implementation then you don't need an *Integration Test*. 
+
+In general there are three different layers of tests. You can find more details and examples for each of them on the [[testing|Testing]] site.
+
+| Amount | Kind of Test | Library / Testing Framework | Characteristics |
+|--------|--------------|-----------------------------|-----------------|
+| 80% | Unit Tests | XCTest, Quick, Nimble | Testing functions and methods in isolation, mocking dependencies, persistence and network calls |
+| 15% | Integration Tests | XCTest, Quick, Nimble | Testing the interaction between different components, making real network calls to the QA environment, persisting data |
+| 5% | Acceptance Tests | XCTest with UITest | Testing user flows and ensuring that the user is able to find their way through the app as intended |
 
 #### Continuous Integration, Continuous Delivery
 Travis, You break it - you fix it

@@ -6,7 +6,7 @@ This document is supposed to give you some guidance that will hopefully be helpf
 **Mosaic** is an open source iOS client for [Pixelated](https://pixelated-project.org/), a system that makes sending and receiving GPG encrypted emails dead-simple. Mosaic is developed using Swift and is still in a very early phase of development. Our goal is to implement an iOS client for Pixelated, that's easy to use and offers access to the most important features of Pixelated.
 
 ### Where to find us?
-To get in contact with fellow devs or just hang around and chat you can join our Slack channel. Simply [grab an invite](https://swiftified.herokuapp.com/) and join. 
+To get in contact with fellow devs or just hang around and chat you can join our Slack channel. Simply [join us on Slack](https://swiftified.herokuapp.com/). Mosaic discussions take place in #mosaic
 
 ### How to contribute?
 If you want to contribute to Mosaic you can simply send us a pull request. More frequent contributors can be added to the organisation and be granted writing rights.

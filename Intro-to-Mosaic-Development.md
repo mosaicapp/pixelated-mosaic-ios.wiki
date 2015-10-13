@@ -17,10 +17,14 @@ You can also create new issues on Github if you notice that something is not wor
 Apart from that you could also send us mockups, designs, and assets that you think might fit into the app. So far we will stick with the iOS default design and focus on developing the most essential features first. For better adoption, however, it will be necessary to offer a good User Experience. If you can help us with that, feel free to contribute!
 
 ## Coding Guidelines
-To ensure that we have a consistent codebase and to make it easy for people to work on our codebase collaboratively we need to establish some basic guidelines about how we develop our app. Please read the next couple of sections carefully if you want to write code for Mosaic and make sure to respect the guidelines. If you disagree with individual decisions feel free to challenge and discuss them with us by opening a Github issue or pinging us on Slack. Some of these guidelines are just written down to have *any* decision to get us started. They are just waiting for someone to bring up a point for taking a different approach. So not everything you read here is cast in stone.
+To ensure that we have a consistent codebase and to make it easy for people to work on our codebase collaboratively we need to establish some basic guidelines about how we develop our app. Please read the next couple of sections carefully if you want to write code for Mosaic and make sure to respect the guidelines. 
+
+If you disagree with individual decisions feel free to challenge and discuss them with us by opening a Github issue or pinging us on Slack. Some of these guidelines are highly opinionated and waiting for someone challenge them.
 
 ### Git Branching
-We are developing everything on master. Nothing else. No feature-branches, no fancy git-flow. Pull request will of course be developed on individual forks. For development over the organisation we just stick with developing everything on master. Read about the [[reasons why|Our-Git-Branching-Model]].
+We are developing everything on master. Nothing else. No feature-branches, no fancy git-flow. Pull request will of course be developed on individual forks. 
+
+Oh, and we're using `git pull --rebase` to have a nice and flat history. Read more about the [[reasons why|Our-Git-Branching-Model]].
 
 ### Swift Versions, SDK Versions and iOS Versions
 
@@ -31,16 +35,20 @@ We are developing everything on master. Nothing else. No feature-branches, no fa
 |iOS Target Version|8.0     |
 
 ### Testing
-Describe our approach to testing
+We believe that testing is an essential part of developing software. We acknowledge TDD to being a good approach to achieve a clear, testable and maintainable design while at the same time ensuring a good test coverage. We do not want to force a development approach to our contributors. Feel free to not develop in a TDD way. However, make sure that all features that you developed are well-tested. Be prepared for untested code to be rejected or ripped out.
 
-#### Continuous Integration, Continuous Delivery
-Travis, You break it - you fix it
+Swift is so far lacking a real Mocking framework which might make testing a little bit more cumbersome on a unit level. We are still convinced that the slight extra effort of mocking your stuff manually (e.g. by providing stubbed or mocked subclasses in your tests) is absolutely worth it. For other levels of testing there are plenty of frameworks around that can help you with writing clear and simple tests.
 
 #### What kind of tests do we have?
 Unit Tests with XCTest
 Integration Tests with XCTest - using real network calls to pixelated dev system
 Acceptance Tests with Quick - BDD style
 Testing UI Flows with UI Tests
+
+#### Continuous Integration, Continuous Delivery
+Travis, You break it - you fix it
+
+
 
 Maybe write more detailed wiki pages for each
 

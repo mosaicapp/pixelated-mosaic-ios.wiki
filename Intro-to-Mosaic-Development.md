@@ -20,7 +20,7 @@ Apart from that you could also send us mockups, designs, and assets that you thi
 To ensure that we have a consistent codebase and to make it easy for people to work on our codebase collaboratively we need to establish some basic guidelines about how we develop our app. Please read the next couple of sections carefully if you want to write code for Mosaic and make sure to respect the guidelines. If you disagree with individual decisions feel free to challenge and discuss them with us by opening a Github issue or pinging us on Slack. Some of these guidelines are just written down to have *any* decision to get us started. They are just waiting for someone to bring up a point for taking a different approach. So not everything you read here is cast in stone.
 
 ### Git Branching
-We are developing everything on master. Nothing else. No feature-branches, no fancy git-flow. Pull request will of course be developed on individual forks. For development over the organisation we just stick with developing everything on master. Read here **TODO: Link to wiki page** about the reasons why.
+We are developing everything on master. Nothing else. No feature-branches, no fancy git-flow. Pull request will of course be developed on individual forks. For development over the organisation we just stick with developing everything on master. Read about the [[reasons why|Our-Git-Branching-Model]].
 
 ### Swift Versions, SDK Versions and iOS Versions
 

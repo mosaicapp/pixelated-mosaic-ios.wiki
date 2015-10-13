@@ -51,14 +51,17 @@ In general there are three different layers of tests. You can find more details 
 | 5% | Acceptance Tests | XCTest with UITest | Testing user flows and ensuring that the user is able to find their way through the app as intended |
 
 #### Continuous Integration, Continuous Delivery
-Travis, You break it - you fix it
+Continuous Integration ensures that every commit will result in the whole application being build and tested. Continuous Delivery is the logical next step on top of CI, running different stages of tests to ensure that the application is in a releasable state at all time. 
 
-
-
-Maybe write more detailed wiki pages for each
+We use [travis-ci](https://travis-ci.org/SwiftMeetupHamburg) to monitor our Github repo and to build and test the app with every commit. Having a green build on travis is our **highest priority**, no discussion. If your commit breaks the build you go and fix it. Otherwise prepare that it will be reverted to the last commit that was green. 
 
 #### Test environments
 
 ### Using the Storyboard
+We decided to roll with the storyboard to create our views. This has been quite a controversial discussion since the storyboard is known to be a pain in the ass sometimes. However, we prefer to have visual guidance, discoverability and a cleaner codebase and are willing to deal with some of the quirks the storyboard has.
+
+Some of the known issues with the Storyboard:
+  * **Merge conflicts**: Even if you don't change anything, as long as the Storyboard is open in XCode, XCode often rounds some values resulting in changes within your storyboard .xml file. Be cautious when you prepare your `git commit` and make sure to do a `git diff` on your storyboard file to see if there are really relevant changes. If there are not, simply do a `git checkout` on the storyboard file to revert all the unnecessary changes XCode has made
 
 ### Design
+For the beginning of the project we are using the default iOS designs. There's nothing custom or fancy yet. This does not at all mean that we don't want to get there or that any effort put into design aspects will be rejected. It just means that our priority is to get some features implemented first. If you have a vision about the design/user experience or even just some tiny aspects about those feel free to implement them. But since there is no clear direction that we want to go this might be thrown away as soon as we are clear about the direction to go.
